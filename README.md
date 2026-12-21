@@ -1,0 +1,1 @@
+Compare JSON objects from `LEFT_JSON` and `RIGHT_JSON` environment variables. Prints changed top-level keys in a deterministic Markdown table.
